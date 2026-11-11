@@ -1,0 +1,14 @@
+# Bí mật
+.env
+
+# Dữ liệu người dùng
+*.db
+*.db-journal
+
+# File Python tự sinh
+__pycache__/
+*.pyc
+
+# Cài đặt riêng của trình soạn code
+.idea/
+.vscode/
