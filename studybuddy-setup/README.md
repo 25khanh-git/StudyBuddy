@@ -15,7 +15,7 @@ Discord → User Settings → Advanced → bật **Developer Mode** → chuột 
 ```bash
 cd studybuddy-setup
 pip install -r requirements.txt
-copy .env .env      # (macOS/Linux: cp)
+copy .env.example .env      # (macOS/Linux: cp .env.example .env)
 # mở .env, điền DISCORD_TOKEN và GUILD_ID
 python setup_server.py
 ```

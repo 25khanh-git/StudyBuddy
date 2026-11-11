@@ -12,3 +12,7 @@ __pycache__/
 # Cài đặt riêng của trình soạn code
 .idea/
 .vscode/
+
+# Log của bot
+logs/
+*.log
